@@ -57,8 +57,9 @@ Structural rules that shape the search:
   role for French-system destinations and for scientific faculties
   everywhere. A French Bac from a homologated school is also the
   smoothest single credential into French public universities; the
-  route runs through the Etudes en France process for students in
-  Lebanon (verify the current calendar early, deadlines fall in the
+  route runs through Parcoursup (January to March), then a short Etudes
+  en France step once admitted, for students in Lebanon. French and EU
+  citizens skip that last step (verify the current calendar early, deadlines fall in the
   final school year).
 - **Freshman route:** American-system universities in Lebanon admit
   students without the official Bac through a freshman year, gated by
@@ -108,7 +109,9 @@ requirements per destination live; figures and rules live in
 
 - Every additional passport in the family reprices the map. An EU
   passport turns Europe from a visa file into a right; run Gate 1 again
-  under that passport before comparing anything. A claimable passport
+  under that passport before comparing anything. It can also close a door:
+  Hungarian citizens cannot get Stipendium Hungaricum and Turkish citizens
+  cannot get Turkiye Burslari, even with a Lebanese passport too. A claimable passport
   not yet issued becomes a roadmap project with a deadline if it could
   land before enrollment.
 - Financial-proof requirements (blocked accounts, bank statements,

@@ -229,7 +229,7 @@ each source but does not carry the links. Before you repeat a claim from it,
 find the source with a live search and give the student that link.
 
 **Exposure is not displacement.** The exposure literature (Eloundou et
-al. 2023 in Science; Felten et al.; Webb) measures technical overlap
+al. 2024 in Science; Felten et al.; Webb) measures technical overlap
 between AI capability and job tasks: Eloundou et al. estimate about 80%
 of US workers have at least 10% of tasks exposed to LLMs and about 19%
 have at least half. Between "exposed" and "displaced" sit adoption cost,
@@ -263,19 +263,20 @@ exactly why verdicts carry falsifiers instead of certainty.
 **Graduate-market pain is occupation-specific, not universal.** UK
 graduate recruitment at leading employers fell a cumulative 24.5% from
 2022 through 2025 (High Fliers 2026), worse than the COVID or 2008
-drops, with the report attributing the weakness primarily to economic
-uncertainty rather than AI. UK Big Four graduate intakes were cut
-between 6% and 29% in 2025 (KPMG the deepest). Meanwhile the US
-aggregate new-graduate outlook recovered to +5.6% for the class of 2026
-(NACE spring update). Young software developers specifically fell about
+drops, with the report blaming economic uncertainty. Its public summary
+does not mention AI either way. UK Big Four graduate and school-leaver intakes were cut by between 6%
+and 29% from 2023 (reported June 2025, KPMG the deepest). Meanwhile US
+employers surveyed by NACE plan more hiring: +5.6% for the class of 2026,
+and a median of +14% for the class of 2027 (the two are measured
+differently, and both are plans, not hires). Young software developers specifically fell about
 20% from the late-2022 peak to mid-2025 in the Canaries data while BLS
 still projects software developers +10% over 2025-2035. The pattern the
 test should expect: decade-scale demand can be fine while the 2023-2026
 entry door tightened sharply in specific fields.
 
 **Serious economists disagree by an order of magnitude, about speed.**
-Acemoglu bounds AI's ten-year macro effect near 1.1% of GDP and holds
-that position in 2026; Goldman Sachs argues for roughly 1.5 percentage
+Acemoglu's 2024 paper puts AI's ten-year effect at about 1.1% to 1.6%
+of US GDP; Goldman Sachs argues for roughly 1.5 percentage
 points of added productivity growth per year. The gap is mostly
 assumptions about how many tasks automate profitably and how fast. OECD
 (2023) titled its assessment "no signs of slowing labour demand (yet)";
@@ -295,23 +296,25 @@ education work. Note that employer-survey projections are expectations,
 not outcomes.
 
 **Capability keeps compounding; do not bet against it.** METR's January
-2026 measurement puts the frontier's 50%-success time horizon at
-roughly five hours of human-expert task length, with the doubling time
-accelerating from about 6.5 months (all-time) to about 89 days (since
-2024). Two caveats travel with the number: reliable (80%-success)
+2026 figure for the frontier was about five hours of human-expert task
+length at 50% success. Its data file later puts an April 2026 model near
+17 hours, but METR calls numbers above 16 hours unreliable. The doubling
+time since 2023 is about 129 days. METR no longer updates the page. Two caveats travel with the number: reliable (80%-success)
 horizons are much shorter, and the task suite is software-heavy, so the
 curve says little about physical, interpersonal, or high-liability
 work. For the test: assume the capability lens keeps moving; argue
 about diffusion and demand, not about whether models improve.
 
 **Sector anchors that survived verification.** WHO projects an 11.1
-million health-worker shortfall by 2030. BLS 2025-2035: healthcare adds
+million health-worker shortfall by 2030, mostly in low- and
+lower-middle-income countries. BLS 2025-2035: healthcare adds
 2.2 million US jobs (about 37% of all new jobs), nurse practitioners
 +41%, information security analysts +21%, electricians +9% with AI
 data-center electricity demand named as a driver, architecture and
 engineering growing much faster than average. Cybersecurity's famous
 "4.8 million gap" is a 2024 figure; ISC2 stopped publishing a gap
-number in 2025, so cite the 2024 figure as dated or not at all. BLS and
+number in 2025. Its 2026 study says 63% of respondents report a staff
+shortage. So cite the 2024 figure as dated or not at all. BLS and
 High Fliers describe the US and UK, not Lebanon or the Gulf; use them
 as evidence about task demand, not as local forecasts.
 

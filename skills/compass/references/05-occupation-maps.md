@@ -59,7 +59,7 @@ student's specialty two years running; licensing bodies accept fully
 remote AI-supervised care pathways at scale.
 **Market note:** the license does not travel automatically. The map is
 robust per market; the roadmap must name the licensing path (Lebanese
-Colloquium, French ECN route, German Approbation, US USMLE) from day one.
+Colloquium, French route for foreign graduates, German Approbation, US USMLE) from day one.
 
 ---
 
@@ -86,8 +86,8 @@ horizons (patient-room robotics remains narrow), demand backed by
 demographic aging in every target market (evidence section carries the
 workforce-shortage figures).
 
-**Verdict: Robust.** The strongest mobility-per-dollar-of-tuition path in
-this file. What to add: language certification early for the target
+**Verdict: Robust.** Many countries recruit nurses, so it can be a good
+path abroad. What to add: language certification early for the target
 market (German B2, IELTS for Gulf and Anglo markets), and a specialty
 (ICU, OR, oncology) that raises both pay and visa priority.
 **Falsifiers:** target-market hiring freezes for foreign nurses two years
@@ -253,8 +253,8 @@ state investment), Europe, remote.
 
 Tier-1 alert triage is structured and automating (High). But the field has
 an adversarial core: attackers adapt, incidents are novel by nature, and
-liability plus trust bind the response layer (Low). Workforce-gap figures
-in the evidence section support sustained demand, with the honest caveat
+liability plus trust bind the response layer (Low). In 2026, 63% of ISC2 respondents
+still report a staff shortage, with the honest caveat
 that AI is eating the routine tier the way it eats all routine tiers.
 
 **Verdict: Robust if specialized.** Skip past tier-1 aspirations: build
@@ -262,8 +262,8 @@ toward incident response, offensive security, cloud security, or
 governance. What to add: hands-on labs and certifications with recognized
 weight, plus the habit of using AI tooling better than the attackers do.
 **Falsifiers:** SOC-analyst job postings in target markets collapse
-without replacement roles appearing; the published workforce gap closes
-for two consecutive reporting years.
+without replacement roles appearing; the share of teams reporting a staff
+shortage falls two years in a row.
 
 ---
 
@@ -353,8 +353,9 @@ jurisdiction early.
 document-heavy track. The protected sides: courtroom and dispute work,
 regulated-sector advisory (finance, energy, data), and any practice where
 the client buys judgment under liability rather than documents. What to
-add: the second jurisdiction (a Lebanese license plus a common-law LLM
-opens the Gulf hubs), and early oral-advocacy or clinic experience.
+add: knowledge of a second legal system (a common-law LLM can help in the
+Gulf hubs, but it is not a licence, and the Lebanese rules say you
+cannot be on a Lebanese bar and a foreign bar at once), and early oral-advocacy or clinic experience.
 **Falsifiers:** big firms cut trainee cohorts two years running in the
 target market; courts or regulators accept AI-drafted filings without
 supervising counsel; a target bar restricts foreign-qualified lawyers
@@ -392,8 +393,7 @@ remote, Gulf agencies, Beirut's small scene.
 
 Execution tasks (layouts, assets, variations, production files) rate High
 across the board: this is the field where generative tools moved from
-assisting to producing first, and the evidence section carries its
-appearance on published decline lists. Creative direction, brand
+assisting to producing first. Creative direction, brand
 strategy, and client trust rate Low to Medium but are senior seats.
 
 **Verdict: Exposed** for the generic execution track. Recommend only
