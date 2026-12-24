@@ -1,0 +1,13 @@
+{
+  "name": "samirkassir-tools",
+  "displayName": "Samir Kassir's Free Tools",
+  "version": "1.0.0",
+  "description": "Four guides in plain words for people at the start: what to study and where (made for Lebanese students), how long your savings would last, whether a business idea is worth a week, and how startups get money. Each one asks short questions, shows its sums and links its sources.",
+  "author": {
+    "name": "Samir Kassir",
+    "url": "https://samirkassir.me"
+  },
+  "homepage": "https://samirkassir.me",
+  "license": "MIT",
+  "keywords": ["students", "career", "lebanon", "savings", "startup", "venture-capital"]
+}
