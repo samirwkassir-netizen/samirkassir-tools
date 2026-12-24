@@ -200,7 +200,8 @@ not verified). USAID scholarships were frozen in 2025.
   graduation, so they fit a later plan.
 - LAU Graduate Research Scholarship: full tuition and a monthly stipend, for some
   research programmes only. Asks for a GPA of 3.5 and allows no outside job (lau.edu.lb,
-  checked 24 December 2026; deadline 31 March 2027). AUB graduate assistantships waive part of tuition for eight
+  read once on 24 December 2026; deadline 31 March 2027). Tell the student to confirm all
+  of this with LAU's graduate office before counting on it. AUB graduate assistantships waive part of tuition for eight
   hours a week with faculty.
 - Not open to Lebanese nationals: Commonwealth scholarships, and AUB's
   Mastercard Foundation programme (it serves African students).

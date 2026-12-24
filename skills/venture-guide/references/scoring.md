@@ -16,7 +16,9 @@ If their words fit an answer clearly, use it and say which one you used.
 3. **You.** How many founders? Can one of them build the product? Who works on it full
    time? How many years have you worked in this field? (Use the founder with the most years.)
 4. **So far.** Is it an idea, a first version, in use, or do people pay? How many months
-   have you worked on it? If people use it: how much did it grow last month, in percent?
+   have you worked on it? If people pay: how much did sales grow last month,
+   in percent? If they use it but do not pay yet: how much did the number of users grow?
+   Never take one for the other.
 5. **Money.** How will you make money? After the direct cost, how much of the price is
    left? Does a customer bring in more than it costs to win them? How much cash do you
    have, what do you spend each month, and what did you sell last month?
@@ -97,7 +99,8 @@ Where are you today?
 - Launched, people use it: 4
 - Customers pay for it: 5
 
-If people use it or pay for it, add points for growth last month:
+If people use it or pay for it, add points for growth last month (growth in sales if they
+pay, growth in users if they do not pay yet):
 - 51.2% or more: 5
 - 23.6% up to 51.1%: 4
 - 4.5% up to 23.5%: 2
@@ -157,14 +160,13 @@ Are customers locked in with a rival?
 - Sales last month are as much as the costs, or more: 10.
 - Otherwise go month by month. Take costs minus sales out of the cash. If the cash goes
   below zero, stop: the runway is the number of full months before that one. If not,
-  raise the sales by last month's growth (use 0 if it is not known or below zero). If
+  raise the sales by last month's growth in sales (use 0 if it is not known or below zero). If
   sales now cover the costs, the score is 10. Stop after 60 months.
 - Runway of 18 months or more: 7. From 12 to 17: 6. From 6 to 11: 4. From 3 to 5: 2.
   Under 3: 1.
 
-The growth used here is the one they gave in "So far". If it is growth in users and not in
-sales, keep the score but also show the runway with flat sales, and say which one the score
-uses.
+Growth in users never counts here. More users with the same sales does not make the cash
+last longer. If they only know how fast users grow, count sales as flat, and say so.
 
 With no growth it is simple: runway = cash divided by (costs minus sales), rounded down.
 
