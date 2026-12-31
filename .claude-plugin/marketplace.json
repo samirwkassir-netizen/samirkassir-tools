@@ -1,0 +1,16 @@
+{
+  "name": "samirkassir-tools",
+  "description": "Free guides for Claude, by Samir Kassir.",
+  "owner": {
+    "name": "Samir Kassir",
+    "url": "https://samirkassir.me"
+  },
+  "plugins": [
+    {
+      "name": "samirkassir-tools",
+      "source": "./",
+      "description": "Four guides in plain words: what to study, how long your savings would last, whether a business idea is worth a week, and how startups get money.",
+      "category": "productivity"
+    }
+  ]
+}

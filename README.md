@@ -1,19 +1,34 @@
 # Samir Kassir's Free Tools
 
-Four guides in plain words. Each one asks you a few short questions, looks up what it needs, shows its sums, and ends with one page you can keep. I am a business student in Beirut and I built them for people my age who are starting from zero.
+**Four free guides you add to your own Claude.** Each one asks you short questions, looks up today's facts and gives you a page you can keep.
 
-## What is inside
+I am a business student in Beirut. I built them for people my age who are starting from zero.
 
-| Guide | What it helps with | You end with |
+### [Download a guide](https://samirkassir.me/tools)
+
+| Guide | The question it answers | Download |
 |---|---|---|
-| **COMPASS** | What to study, where, and what comes after. Made for Lebanese students, in high school or at university. | A written plan, two backups, and the dates that matter |
-| **Mini Wealth Manager** | How much of your money you can really use, and how long it would last | A one-page savings plan with options in your country |
-| **Startup Idea Test** | Whether a business idea is worth a week of your time | A clear answer, the three hardest questions, and one cheap test |
-| **Venture Guide** | How startups get money, how an investor might score an idea, and how much of the company you would keep | A score with its reasons, or a table of who owns what |
+| **COMPASS** | What should I study, where, and what comes after? Made for Lebanese students | [Get it](https://samirkassir.me/tools#study) |
+| **Mini Wealth Manager** | How long will my savings last, and what should I do first? | [Get it](https://samirkassir.me/tools#savings) |
+| **Startup Idea Test** | Is my business idea worth a week of my time? | [Get it](https://samirkassir.me/tools#startup) |
+| **Venture Guide** | How do startups get money, and how much of my company would I keep? | [Get it](https://samirkassir.me/tools#venture) |
 
-## Try it
+## Why download it?
 
-Turn on web search first, because the guides look up today's prices, rates and rules. Then ask, for example:
+My website has a quick version of each tool. The guide you download goes further, because your own Claude can ask about your situation and search the web for today's prices, rules and dates.
+
+## How to add one
+
+**In the Claude app:** open the [download page](https://samirkassir.me/tools), pick a guide and follow the steps there. You don't need to know how to code.
+
+**In Claude Code**, this adds all four at once:
+
+```bash
+claude plugin marketplace add samirwkassir-netizen/samirkassir-tools
+claude plugin install samirkassir-tools@samirkassir-tools
+```
+
+Turn on web search, then write something like:
 
 - "Run COMPASS with me. I study business in Beirut and I don't know if I should work or do a master's."
 - "Run the Mini Wealth Manager with me. Some of my savings are stuck in a bank."
@@ -22,18 +37,33 @@ Turn on web search first, because the guides look up today's prices, rates and r
 
 You can write in English, French or Arabic.
 
+## How it is built
+
+A guide, called a "skill" in Claude, is a folder of plain text files. There is no program inside.
+
+```
+skills/<guide>/SKILL.md      the main instructions: what to ask, in which order, and what never to do
+skills/<guide>/references/   the details Claude opens only when it needs them
+skills/compass/templates/    the layout of the final plan
+tests/test_skills.py         checks that no file is missing or badly named
+```
+
+Keeping the details in separate files means Claude reads less at a time and stays on the question. Every guide follows the same two rules: never invent a number, and give a source and a date for facts from the web.
+
+To run the checks: `python3 tests/test_skills.py`. They also run on GitHub after every push.
+
 ## Your data
 
-The plugin is text only. It runs no code, connects to no server of mine, and sends me nothing. Your answers stay in your conversation with Claude. When Claude searches the web, the guides tell it to search for the country, the product or the rule, and never for your name, your amounts or your idea.
+The guides send me nothing. Your answers stay in your conversation with Claude. The guides tell Claude never to search the web for your name, your amounts or your idea.
 
-## What it is not
+## Limits
 
-These guides are for learning. They are not financial, investment, legal or tax advice, and they never pick a product or tell you to buy one. For a big decision, talk to a licensed professional in your country. Some figures inside carry a date from 2026. The guides tell Claude to check them again before using them.
+These guides are for learning. They are not financial, legal or tax advice. Some facts inside are from 2026, and the guides tell Claude to check them again. For a big decision, talk to a professional in your country.
 
-COMPASS can plan for high school students. If the student is under 18, a parent, teacher or counselor should run it with them.
+If a student is under 18, a parent, teacher or counselor should run COMPASS with them.
 
 ## Contact
 
-Questions, mistakes or problems: samirwkassir@gmail.com, or [samirkassir.me](https://samirkassir.me).
+Found a mistake? [Open an issue](https://github.com/samirwkassir-netizen/samirkassir-tools/issues) or write to samirwkassir@gmail.com.
 
-MIT licence.
+[MIT licence](LICENSE). Built by [Samir Kassir](https://samirkassir.me) with Claude.
